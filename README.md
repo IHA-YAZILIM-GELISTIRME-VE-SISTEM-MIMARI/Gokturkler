@@ -1,0 +1,2 @@
+# Gokturkler
+Durma çünkü duramayız.

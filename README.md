@@ -9,9 +9,7 @@ Gazi Mustafa Kemal Atatürk;
 
     
 
-Mevlana;
 
-"Sakın ümitsizliğe kapılma! Her gecenin bir sabahı, her kışın bir baharı vardır."
 
                                                                           
 
